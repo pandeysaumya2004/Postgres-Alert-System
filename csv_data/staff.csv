@@ -1,0 +1,5 @@
+store_id,first_name,last_name,role,salary
+1,John,Doe,Manager,75000.0
+1,Jane,Smith,Cashier,40000.0
+2,Alice,Brown,Manager,70000.0
+3,Kenji,Sato,Cashier,45000.0

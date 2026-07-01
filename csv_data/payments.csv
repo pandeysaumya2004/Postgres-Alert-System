@@ -1,0 +1,4 @@
+invoice_id,amount,payment_method
+1,1214.98,Credit Card
+3,1089.98,Bank Transfer
+4,154.97,Cash
